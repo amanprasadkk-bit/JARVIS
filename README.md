@@ -197,7 +197,7 @@ while True:
         ):
             print(f"{botname}\n{q1}\n")
             a1 = input(f"{botname}\n{q1}\nYOU:").lower()
-            a2 = int(input(f"{botname}\nIn KGs:"))
+            a2 = int(input(f"{botname}\n{A2}\nIn KGs:"))
         elif any(
             word in survey
             for word in {"no", "next time", "never", "i dont", "not free"}
