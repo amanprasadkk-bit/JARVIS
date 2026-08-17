@@ -149,5 +149,5 @@ while True:
         print(f"{botname}\nProceed to pay.")
         #working on soon 
     else:
-       print(f"{botname}\nSorry i did not understand that or maybe there is a typo or missprint.")
+       print(f"{botname}\nSorry i did not understand that or maybe there is a typo\n please try again.")
 
